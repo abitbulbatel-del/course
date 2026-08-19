@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>קורס בינה מלאכותית למילואימניקים</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  :root{
+    --purple:#A855F7;
+    --purple-light:#F3E8FF;
+    --purple-border:rgba(168,85,247,0.35);
+    --bg:#FAF8F4;
+    --white:#FFFFFF;
+    --text:#1A1A1A;
+    --muted:#666666;
+    --line:rgba(0,0,0,0.08);
+    --shadow:0 2px 16px rgba(0,0,0,0.07);
+  }
+  body{
+    font-family:'Heebo','Segoe UI','Arial Hebrew',Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    direction:rtl;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+    display:flex;
+    justify-content:center;
+  }
+  .wrap{width:100%;max-width:640px;padding:clamp(36px,8vw,64px) 22px 60px;}
+  h1,h2{font-weight:800;letter-spacing:-0.02em;margin:0;text-wrap:balance;}
+  p{color:var(--muted);margin:0;}
+
+  .head{text-align:center;}
+  .tag{
+    display:inline-flex;align-items:center;gap:6px;
+    color:var(--purple);border:1.5px solid var(--purple);
+    border-radius:30px;padding:6px 18px;font-weight:700;font-size:14px;
+  }
+  .divider{width:48px;height:4px;background:var(--purple);border-radius:2px;margin:16px auto 20px;}
+  h1{font-size:clamp(28px,7vw,38px);}
+  .intro{font-size:16px;color:var(--text);margin-top:14px;max-width:46ch;margin-left:auto;margin-right:auto;}
+
+  .sessions{margin-top:44px;display:flex;flex-direction:column;}
+  .session{
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:16px;
+    padding:22px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .session:first-child{padding-top:0;}
+  .num{
+    font-family:'Space Grotesk',monospace;
+    font-weight:700;
+    font-size:15px;
+    color:var(--purple);
+    background:var(--purple-light);
+    border-radius:50%;
+    width:34px;height:34px;
+    display:flex;align-items:center;justify-content:center;
+    flex:none;
+  }
+  .session h2{font-size:18px;}
+  .session p{margin-top:6px;font-size:14.5px;}
+
+  .closing{
+    margin-top:40px;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:22px 24px;
+    box-shadow:var(--shadow);
+    text-align:center;
+  }
+  .closing p{color:var(--text);font-size:14.5px;}
+  .closing .contact{margin-top:14px;font-size:14px;}
+  .closing .contact a{color:var(--purple);font-weight:700;text-decoration:none;}
+  .closing .contact span{color:var(--muted);}
+
+  .partner{
+    text-align:center;
+    margin-top:32px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .footer-mark{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin-top:14px;font-weight:700;font-size:13px;color:var(--muted);
+  }
+  .footer-mark .dot{width:6px;height:6px;border-radius:50%;background:var(--purple);}
+
+  @media print{
+    body{background:#fff;}
+    .session{break-inside:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <span class="tag">קורס בינה מלאכותית, 9 מפגשים</span>
+    <div class="divider"></div>
+    <h1>קורס בינה מלאכותית למילואימניקים</h1>
+    <p class="intro">מתחילים מאיך בכלל מדברים עם בינה מלאכותית, ומסיימים בסוכנים שעושים עבודה בעצמם. תשעה מפגשים, כל אחד עומד גם בפני עצמו.</p>
+  </div>
+
+  <div class="sessions">
+
+    <div class="session">
+      <span class="num">1</span>
+      <div>
+        <h2>מבוא לבינה מלאכותית, ותרגול פרומפטים</h2>
+        <p>מה זה בינה מלאכותית, בלי הרצאה. חמש דקות רקע ואז ישר לתרגול: כל אחד כותב פרומפט אמיתי על הטלפון שלו, ולומד לשפר אותו בזמן אמת.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">2</span>
+      <div>
+        <h2>ChatGPT ו Gemini</h2>
+        <p>שני הכלים שכולם כבר מכירים, ברמה שאף אחד לא הראה לכם. תכנון לוח זמנים משפחתי, סיכום ישיבות, קורות חיים.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">3</span>
+      <div>
+        <h2>Claude</h2>
+        <p>כלי אחר, ליכולות אחרות. ניתוח דוח אקסל, סיכום תיבת מייל שלמה, בלי לפתוח קובץ אחד בעצמכם.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">4</span>
+      <div>
+        <h2>AI על המסמכים שלכם</h2>
+        <p>NotebookLM עונה רק מתוך המסמכים שאתם מזינים לו. מתאים בול לזכויות המילואימניק ולקבצים אישיים.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">5</span>
+      <div>
+        <h2>יצירת תמונות</h2>
+        <p>מפרומפט טקסט לתמונה שאפשר באמת להשתמש בה. כולל עריכת תמונות קיימות, לא רק יצירה מאפס.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">6</span>
+      <div>
+        <h2>יצירת סרטונים</h2>
+        <p>מטקסט או מתמונה לסרטון גמור. בלי מצלמה, בלי עורך וידאו.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">7</span>
+      <div>
+        <h2>מוזיקה וקול</h2>
+        <p>Suno יוצר מוזיקה מאפס. ElevenLabs נותן קול לכל טקסט. שני כלים שהופכים רעיון לתוצר שאפשר לשמוע.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">8</span>
+      <div>
+        <h2>סדנת השוואה ושילוב כלים</h2>
+        <p>אותו פרומפט בשלושה מודלים במקביל, הקבוצה מצביעה מי ניצח. תרגול לזיהוי הזיה: מתי בינה מלאכותית טועה בביטחון מלא.</p>
+      </div>
+    </div>
+
+    <div class="session">
+      <span class="num">9</span>
+      <div>
+        <h2>סוכנים וסקילים</h2>
+        <p>הצעד הבא: בינה מלאכותית שמבצעת משימה בעצמה, לא רק עונה על שאלה. סיכום הקורס, ולאן ממשיכים משם.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="closing">
+    <p>זה המבנה המלא. תוכן כל מפגש בפירוט נבנה בהמשך, מפגש אחר מפגש.</p>
+    <div class="contact">
+      <span>לשאלות ותיאום: </span><a href="mailto:info.batelab@gmail.com" dir="ltr">info.batelab@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="partner">בשיתוף מכון מסע וצמיחה</div>
+  <div class="footer-mark"><span class="dot"></span>Simple Batel</div>
+
+</div>
+</body>
+</html>
